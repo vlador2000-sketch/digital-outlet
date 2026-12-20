@@ -8,7 +8,7 @@
   const key = s => s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/['’]/g,"").replace(/[^a-z0-9]+/g," ").trim().replace(/\bcod\b/g,"call of duty").replace(/\btlou\b/g,"the last of us").replace(/\bpart 2\b/g,"part ii").replace(/\bsports\b/g,"").replace(/\s+/g," ").trim();
   function labelCard(card) {
     const title = text(card, ".game"), video = card.querySelector("a.cta");
-    video.setAttribute("aria-label","Pronađi snimke za "+title+" na YouTube-u");
+    video.setAttribute("aria-label","Snimci za "+title+" — pretraga na YouTube-u");
     if (!video.textContent.trim()) video.append("Snimci");
     const price = card.querySelector(".price");
     if (/^\d+€$/.test(price.textContent.trim())) price.textContent=price.textContent.trim().replace("€",",00 €");
