@@ -28,8 +28,8 @@
 .hero:after{content:"";position:absolute;inset:auto -10% -45% -10%;height:180px;background:linear-gradient(90deg,transparent,#1683ff66,transparent);transform:rotate(-5deg)}
 .brand{display:flex;gap:18px;align-items:center}.brand img{width:92px;height:92px;border-radius:50%;object-fit:cover;background:#fff;box-shadow:0 0 0 5px #fff1,0 12px 35px #0008}.title{font-size:clamp(28px,5vw,54px);font-weight:900;letter-spacing:-1.5px;margin:0}.sub{color:var(--muted);font-size:16px;margin:6px 0 0}.sticker{display:inline-block;margin-top:14px;padding:8px 13px;border-radius:12px;font-weight:900;background:linear-gradient(135deg,var(--yellow),#ffb300);color:#161616;transform:rotate(-2deg);box-shadow:0 5px 16px #0006}
 .toolbar{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0}.toolbar input,.toolbar select{flex:1;min-width:160px;background:#0b1a2d;color:var(--white);border:1px solid var(--line);border-radius:12px;padding:12px 14px;font-size:15px}.stats{color:var(--muted);margin:0 0 14px}
-.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}@media(max-width:900px){.grid{grid-template-columns:repeat(3,1fr)}}@media(max-width:650px){.grid{grid-template-columns:repeat(2,1fr)}.wrap{padding:10px}.hero{padding:16px}.brand img{width:74px;height:74px}}
-.cover{width:100%;aspect-ratio:0.78;object-fit:cover;border-radius:12px;border:1px solid #284a70;display:block;background:#06101d}.card{background:linear-gradient(180deg,#10223a,#0b1727);border:1px solid var(--line);border-radius:18px;padding:12px;position:relative;min-height:185px;display:flex;flex-direction:column;gap:9px;box-shadow:0 8px 24px #0004}.tag{align-self:flex-start;font-size:11px;font-weight:900;padding:5px 8px;border-radius:999px;background:#102f54;border:1px solid #1d5da0}.game{font-weight:850;font-size:16px;line-height:1.18;min-height:39px}.platform{display:flex;gap:5px;flex-wrap:wrap}.pill{font-size:11px;font-weight:800;padding:4px 7px;border-radius:8px;border:1px solid #335679;color:#d9efff}.cta{margin-top:auto;text-decoration:none;text-align:center;font-weight:900;padding:9px 10px;border-radius:11px;background:linear-gradient(135deg,#1683ff,#0b63d8);color:white}.cta:hover{filter:brightness(1.08)}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}@media(max-width:900px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}@media(max-width:650px){.grid{grid-template-columns:repeat(2,1fr)}.wrap{padding:10px}.hero{padding:16px}.brand img{width:74px;height:74px}}
+.card{background:linear-gradient(180deg,#10223a,#0b1727);border:1px solid var(--line);border-radius:18px;padding:12px;position:relative;min-height:185px;display:flex;flex-direction:column;gap:9px;box-shadow:0 8px 24px #0004}.tag{align-self:flex-start;font-size:11px;font-weight:900;padding:5px 8px;border-radius:999px;background:#102f54;border:1px solid #1d5da0}.game{font-weight:850;font-size:16px;line-height:1.18;min-height:39px}.platform{display:flex;gap:5px;flex-wrap:wrap}.pill{font-size:11px;font-weight:800;padding:4px 7px;border-radius:8px;border:1px solid #335679;color:#d9efff}.cta{margin-top:auto;text-decoration:none;text-align:center;font-weight:900;padding:9px 10px;border-radius:11px;background:linear-gradient(135deg,#1683ff,#0b63d8);color:white}.cta:hover{filter:brightness(1.08)}
 .footer{margin:18px 0 6px;padding:18px;border-top:1px solid var(--line);color:var(--muted);text-align:center}.footer b{color:var(--white)}
 .hidden{display:none!important}.sale{background:linear-gradient(135deg,#ff3355,#ff8f00);color:white}.emoji{font-size:25px}
 .cta{display:flex;align-items:center;justify-content:center;gap:10px}.yt-icon{width:38px;height:30px;flex:0 0 auto}.footer .yt-icon{width:28px;height:22px;vertical-align:middle;margin:0 5px}.footer{display:block}
@@ -65,14 +65,16 @@ body{
 }
 .cover{
   width:100% !important;
+  height:auto !important;
   aspect-ratio:1 / 1.08 !important;
-  object-fit:cover !important;
+  object-fit:contain !important;
+  padding:4px;
   object-position:center !important;
   display:block !important;
   border-radius:18px !important;
   border:1px solid rgba(255,255,255,.12) !important;
   box-shadow:0 10px 22px rgba(0,0,0,.35) !important;
-  background:#081525 !important;
+  background:#071321 !important;
 }
 .game{
   margin:13px 3px 12px !important;
@@ -81,6 +83,7 @@ body{
   line-height:1.18 !important;
   font-weight:800 !important;
   letter-spacing:-.25px;
+  overflow-wrap:anywhere;
 }
 .tag{
   margin-top:11px !important;
@@ -121,86 +124,6 @@ body{
   background:rgba(5,22,39,.88) !important;
   box-shadow:inset 0 1px 0 rgba(255,255,255,.05),0 8px 22px rgba(0,0,0,.18);
 }
-
-
-.ufc6cover{
-  object-fit:contain !important;
-  object-position:center center !important;
-  background:linear-gradient(180deg,#071321,#0b1b2c) !important;
-  padding:6px !important;
-  box-sizing:border-box !important;
-}
-
-
-.ufc6cover{
-  object-fit:contain !important;
-  object-position:center center !important;
-  background:linear-gradient(180deg,#071321,#0b1b2c) !important;
-  padding:6px !important;
-  box-sizing:border-box !important;
-}
-
-.cover{height:auto!important;object-fit:contain!important;object-position:center!important;background:#071321!important;padding:4px!important;box-sizing:border-box!important;} .card{overflow:hidden!important;}
-/* PREMIUM — prvih 10 kartica */
-.card:nth-child(-n+10){
-  position:relative !important;
-  overflow:hidden !important;
-  padding:12px !important;
-  border-radius:24px !important;
-  border:1px solid rgba(77,164,255,.38) !important;
-  background:linear-gradient(145deg,#102944 0%,#061625 58%,#03101c 100%) !important;
-  box-shadow:0 16px 34px rgba(0,0,0,.36),inset 0 1px 0 rgba(255,255,255,.07) !important;
-}
-.card:nth-child(-n+10)::after{
-  content:"";
-  position:absolute; inset:0; pointer-events:none;
-  background:linear-gradient(135deg,rgba(255,255,255,.06),transparent 28%,transparent 72%,rgba(0,112,255,.05));
-}
-.card:nth-child(-n+10) .cover{
-  width:100% !important;
-  aspect-ratio:0.78 !important;
-  object-fit:contain !important;
-  object-position:center !important;
-  padding:5px !important;
-  box-sizing:border-box !important;
-  border-radius:18px !important;
-  border:1px solid rgba(255,255,255,.12) !important;
-  background:#071321 !important;
-  box-shadow:0 12px 24px rgba(0,0,0,.42) !important;
-  display:block !important;
-}
-.card:nth-child(-n+10) .game{
-  font-size:18px !important;
-  font-weight:850 !important;
-  line-height:1.18 !important;
-  min-height:43px !important;
-  margin:13px 3px 11px !important;
-  letter-spacing:-.2px !important;
-}
-.card:nth-child(-n+10) .tag{
-  border-radius:999px !important;
-  background:rgba(8,68,120,.35) !important;
-  border:1px solid rgba(76,165,255,.40) !important;
-  box-shadow:inset 0 1px 0 rgba(255,255,255,.06) !important;
-}
-.card:nth-child(-n+10) .cta{
-  height:46px !important;
-  min-height:46px !important;
-  border-radius:15px !important;
-  background:linear-gradient(180deg,#111c2b,#080f19) !important;
-  border:1px solid rgba(255,0,0,.42) !important;
-  box-shadow:0 8px 18px rgba(0,0,0,.28),inset 0 1px 0 rgba(255,255,255,.06) !important;
-  display:flex !important;
-  align-items:center !important;
-  justify-content:center !important;
-  gap:9px !important;
-}
-.card:nth-child(-n+10) .yt-icon{
-  width:31px !important;
-  height:22px !important;
-  display:inline-flex !important;
-}
-
 </style>
 
 <style id="digital-price-fix">
@@ -258,6 +181,7 @@ body{
 .footer .instagram-link:hover,.footer .instagram-link:focus-visible{text-decoration:underline;color:#f6fbff}
 .footer .instagram-icon{width:21px;height:21px;flex:0 0 auto}
 </style><style>/* DiGiTaL OUTLET */
+#grid .card .price { margin-top: auto !important; }
 @media (max-width: 650px) {
   .wrap #grid.grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -278,13 +202,10 @@ body{
     font-size: clamp(17px, 5vw, 18px) !important;
     min-height: 2.4em !important;
     line-height: 1.2 !important;
-    overflow-wrap: anywhere;
   }
-  #grid .card .price { margin-top: auto !important; }
   #grid .card .cta { height: 48px !important; }
 }
 @media (min-width: 651px) and (max-width: 900px) {
-  #grid .card .price { margin-top: auto !important; }
   #grid .card .cta { height: 48px !important; }
 }
 </style><style>.card .m-cover{display:contents}.m-cover > source{display:none!important}</style>
@@ -354,7 +275,7 @@ document.addEventListener('error', function(event) {
 <picture class="m-cover"><source media="(max-width: 900px)" type="image/webp" srcset="/covers/mob/30-e98fa3f611.webp"><img loading="lazy" decoding="async" class="cover" src="https://image.api.playstation.com/vulcan/ap/rnd/202507/2511/19ad6574090b6a71c88f0e6152ae5a668cc85882d87c51b5.png" alt="EA SPORTS FC 26"></picture>
 <span class="tag">🎮 Sport</span>
 <div class="game">EA SPORTS FC 26</div>
-<div class="price">19€</div>
+<div class="price">10€</div>
 <a class="cta" target="_blank" rel="noopener" href="https://www.youtube.com/results?search_query=EA+SPORTS+FC+26+review">
 <svg class="yt-icon" viewBox="0 0 24 24" aria-hidden="true">
 <rect x="2" y="5" width="20" height="14" rx="4" fill="#FF0000"/>
